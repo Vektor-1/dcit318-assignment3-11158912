@@ -7,5 +7,5 @@ build_property.InvariantGlobalization =
 build_property.PlatformNeutralAssembly = 
 build_property.EnforceExtendedAnalyzerRules = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
-build_property.RootNamespace = File_Management_System
-build_property.ProjectDir = /Users/admin/Projects/Work/dcit318-assignment3-11158912/File Management System/File Management System/
+build_property.RootNamespace = School_Grading_System
+build_property.ProjectDir = /Users/admin/Projects/Work/dcit318-assignment3-11158912/School Grading System/School Grading System/
