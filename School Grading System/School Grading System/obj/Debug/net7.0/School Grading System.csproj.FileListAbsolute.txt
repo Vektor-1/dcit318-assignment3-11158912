@@ -1,0 +1,15 @@
+/Users/admin/Projects/Work/dcit318-assignment3-11158912/School Grading System/School Grading System/bin/Debug/net7.0/School Grading System
+/Users/admin/Projects/Work/dcit318-assignment3-11158912/School Grading System/School Grading System/bin/Debug/net7.0/School Grading System.deps.json
+/Users/admin/Projects/Work/dcit318-assignment3-11158912/School Grading System/School Grading System/bin/Debug/net7.0/School Grading System.runtimeconfig.json
+/Users/admin/Projects/Work/dcit318-assignment3-11158912/School Grading System/School Grading System/bin/Debug/net7.0/School Grading System.dll
+/Users/admin/Projects/Work/dcit318-assignment3-11158912/School Grading System/School Grading System/bin/Debug/net7.0/School Grading System.pdb
+/Users/admin/Projects/Work/dcit318-assignment3-11158912/School Grading System/School Grading System/obj/Debug/net7.0/School Grading System.csproj.AssemblyReference.cache
+/Users/admin/Projects/Work/dcit318-assignment3-11158912/School Grading System/School Grading System/obj/Debug/net7.0/School Grading System.GeneratedMSBuildEditorConfig.editorconfig
+/Users/admin/Projects/Work/dcit318-assignment3-11158912/School Grading System/School Grading System/obj/Debug/net7.0/School Grading System.AssemblyInfoInputs.cache
+/Users/admin/Projects/Work/dcit318-assignment3-11158912/School Grading System/School Grading System/obj/Debug/net7.0/School Grading System.AssemblyInfo.cs
+/Users/admin/Projects/Work/dcit318-assignment3-11158912/School Grading System/School Grading System/obj/Debug/net7.0/School Grading System.csproj.CoreCompileInputs.cache
+/Users/admin/Projects/Work/dcit318-assignment3-11158912/School Grading System/School Grading System/obj/Debug/net7.0/School Grading System.dll
+/Users/admin/Projects/Work/dcit318-assignment3-11158912/School Grading System/School Grading System/obj/Debug/net7.0/refint/School Grading System.dll
+/Users/admin/Projects/Work/dcit318-assignment3-11158912/School Grading System/School Grading System/obj/Debug/net7.0/School Grading System.pdb
+/Users/admin/Projects/Work/dcit318-assignment3-11158912/School Grading System/School Grading System/obj/Debug/net7.0/School Grading System.genruntimeconfig.cache
+/Users/admin/Projects/Work/dcit318-assignment3-11158912/School Grading System/School Grading System/obj/Debug/net7.0/ref/School Grading System.dll

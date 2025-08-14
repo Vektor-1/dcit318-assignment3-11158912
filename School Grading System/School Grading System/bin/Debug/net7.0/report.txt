@@ -1,0 +1,5 @@
+John Doe (ID: 1): Score = 85, Grade = A
+Jane Smith (ID: 2): Score = 72, Grade = B
+Alex Brown (ID: 3): Score = 90, Grade = A
+Mary Johnson (ID: 4): Score = 65, Grade = C
+Chris Lee (ID: 5): Score = 55, Grade = D
