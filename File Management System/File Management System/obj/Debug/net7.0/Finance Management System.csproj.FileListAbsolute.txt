@@ -1,0 +1,15 @@
+/Users/admin/Projects/Work/dcit318-assignment3-11158912/File Management System/File Management System/obj/Debug/net7.0/Finance Management System.csproj.AssemblyReference.cache
+/Users/admin/Projects/Work/dcit318-assignment3-11158912/File Management System/File Management System/obj/Debug/net7.0/Finance Management System.GeneratedMSBuildEditorConfig.editorconfig
+/Users/admin/Projects/Work/dcit318-assignment3-11158912/File Management System/File Management System/obj/Debug/net7.0/Finance Management System.AssemblyInfoInputs.cache
+/Users/admin/Projects/Work/dcit318-assignment3-11158912/File Management System/File Management System/obj/Debug/net7.0/Finance Management System.AssemblyInfo.cs
+/Users/admin/Projects/Work/dcit318-assignment3-11158912/File Management System/File Management System/obj/Debug/net7.0/Finance Management System.csproj.CoreCompileInputs.cache
+/Users/admin/Projects/Work/dcit318-assignment3-11158912/File Management System/File Management System/bin/Debug/net7.0/Finance Management System
+/Users/admin/Projects/Work/dcit318-assignment3-11158912/File Management System/File Management System/bin/Debug/net7.0/Finance Management System.deps.json
+/Users/admin/Projects/Work/dcit318-assignment3-11158912/File Management System/File Management System/bin/Debug/net7.0/Finance Management System.runtimeconfig.json
+/Users/admin/Projects/Work/dcit318-assignment3-11158912/File Management System/File Management System/bin/Debug/net7.0/Finance Management System.dll
+/Users/admin/Projects/Work/dcit318-assignment3-11158912/File Management System/File Management System/bin/Debug/net7.0/Finance Management System.pdb
+/Users/admin/Projects/Work/dcit318-assignment3-11158912/File Management System/File Management System/obj/Debug/net7.0/Finance Management System.dll
+/Users/admin/Projects/Work/dcit318-assignment3-11158912/File Management System/File Management System/obj/Debug/net7.0/refint/Finance Management System.dll
+/Users/admin/Projects/Work/dcit318-assignment3-11158912/File Management System/File Management System/obj/Debug/net7.0/Finance Management System.pdb
+/Users/admin/Projects/Work/dcit318-assignment3-11158912/File Management System/File Management System/obj/Debug/net7.0/Finance Management System.genruntimeconfig.cache
+/Users/admin/Projects/Work/dcit318-assignment3-11158912/File Management System/File Management System/obj/Debug/net7.0/ref/Finance Management System.dll
