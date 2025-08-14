@@ -1,4 +1,27 @@
 ﻿<Properties StartupConfiguration="{34B745A1-21BB-4F0D-9FF2-B375EB5DFE9F}|Default">
   <MultiItemStartupConfigurations />
-  <MonoDevelop.Ide.ItemProperties.HealthCare_220System FirstBuild="True" />
+  <MonoDevelop.Ide.ItemProperties.HealthCare_220System PreferredExecutionTarget="MonoDevelop.Default" />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.Workbench ActiveDocument="HealthCare System/HealthSystemApp.cs">
+    <Files>
+      <File FileName="HealthCare System/Program.cs" Line="13" Column="1" />
+      <File FileName="HealthCare System/Patient.cs" Line="2" Column="1" />
+      <File FileName="HealthCare System/Prescription.cs" Line="2" Column="1" />
+      <File FileName="HealthCare System/Repository.cs" Line="26" Column="9" />
+      <File FileName="HealthCare System/HealthSystemApp.cs" Line="64" Column="14" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="HealthCare System" expanded="True">
+            <Node name="HealthCare System" expanded="True" />
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
 </Properties>
