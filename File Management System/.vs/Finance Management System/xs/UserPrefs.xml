@@ -1,0 +1,31 @@
+﻿<Properties StartupConfiguration="{1ACAD68B-E8F4-40D6-A3D7-19E76190C85E}|Default">
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.ItemProperties.Finance_220Management_220System PreferredExecutionTarget="MonoDevelop.Default" />
+  <MonoDevelop.Ide.Workbench ActiveDocument="../Finance Management System/Finance Management System/FinanceApp.cs">
+    <Files>
+      <File FileName="File Management System/Program.cs" Line="1" Column="14" />
+      <File FileName="File Management System/ITransactionProcessor.cs" Line="2" Column="1" />
+      <File FileName="File Management System/SavingsAccount.cs" Line="9" Column="1" />
+      <File FileName="File Management System/FinanceApp.cs" Line="35" Column="1" />
+      <File FileName="File Management System/Program.cs" Line="2" Column="1" />
+      <File FileName="File Management System/Account.cs" Line="2" Column="1" />
+      <File FileName="File Management System/Transaction.cs" Line="2" Column="1" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="Finance Management System" expanded="True">
+            <Node name="Finance Management System" expanded="True">
+              <Node name="Dependencies" expanded="True" />
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+</Properties>

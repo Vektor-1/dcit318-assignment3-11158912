@@ -1,11 +1,12 @@
 ﻿using System;
-namespace File_Management_System
+
+namespace FinanceManagementSystem
 {
-	public class Transaction
-	{
-		public Transaction()
-		{
-		}
-	}
+    public record Transaction(
+        int Id,
+        DateTime Date,
+        decimal Amount,
+        string Category
+    );
 }
 
